@@ -285,10 +285,31 @@ body {
 }
 
 .testimoni .testimoni-card {
-
+  background: linear-gradient(145deg, #1a1308, #2d1f0f);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
+.testimoni .testimoni-card .star {
+  color: var(--warna2);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
 
+.testimoni .testimoni-card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.testimoni .testimoni-card h4 {
+  color: var(--warna2);
+  font-size: 1.2rem;
+}
 
 footer {
   background: linear-gradient(135deg, var(--primary), var(--accent));
